@@ -18,7 +18,7 @@ body {
 }
 @media (orientation: landscape) and (min-width: 480px) {
     .app-container {
-        flex-flow: column nowrap;
+        flex-flow: row nowrap;
     }
 }
 
