@@ -1,0 +1,94 @@
+body {
+    background-color: #ffffff;
+    font-family: Futura;
+    font-weight: 100;
+    font-size: 17px;
+    padding: 1vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.app-container {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+.progress-block-container {
+    display: flex;
+    flex-flow: column nowrap;
+}
+.progress-block {
+    margin: 5vh;
+}
+
+.inputs-container {
+    margin: 5vh;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: left;
+}
+.input-element {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+
+    gap: 1vw;
+}
+input {
+    height: 34px;
+    width: 50px;
+    border-radius: 34px;
+    cursor: pointer;
+    border: 1px solid black;
+    font: inherit;
+    text-align: center;
+}
+/* Имплементация toggle switch */
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 34px;
+}
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color:  #eef3f6;
+    -webkit-transition: 0.2s;
+    transition: 0.2s;
+    border-radius: 34px;
+
+}
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: 0.2s;
+    transition: 0.2s;
+    border-radius: 50%;
+
+}
+input:checked + .slider {
+    background-color: #005dff;
+}
+input:checked + .slider:before {
+    -webkit-transform: translateX(17px);
+    -ms-transform: translateX(17px);
+    transform: translateX(17px);
+}
