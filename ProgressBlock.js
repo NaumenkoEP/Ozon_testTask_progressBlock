@@ -8,7 +8,7 @@ class ProgressBlock {
         this.borderWidth = borderWidth;
         this.visibility = visibility;
 
-       this.animation = null;
+        this.animation = null;
 
         this.class = "progress-block"
 
@@ -28,7 +28,7 @@ class ProgressBlock {
         const innerRadius = `calc(100% - ${this.borderWidth}px)`;
 
         element.style.background = `
-            radial-gradient(closest-side, ${backgroundColor} ${innerRadius}, transparent ${innerRadius}),
+            radial-gradient(closest-side, ${this.backgroundColor} ${innerRadius}, transparent ${innerRadius}),
             conic-gradient(
                 ${this.fillColor} 0% var(--progress-value),
                 ${this.emptyColor} var(--progress-value) 100%
