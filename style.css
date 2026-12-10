@@ -14,6 +14,12 @@ body {
 .app-container {
     display: flex;
     flex-flow: column nowrap;
+    /* box-sizing: border-box; */
+}
+@media (orientation: landscape) and (min-width: 480px) {
+    .app-container {
+        flex-flow: column nowrap;
+    }
 }
 
 .progress-block-container {
